@@ -94,8 +94,8 @@ You do not need an enterprise budget or active remote nodes to test or contribut
 
 I am developing this project solo, and pull requests or architectural reviews are highly welcome. If you have experience with Nginx proxy-cache tuning, Go systems programming, Linux sandboxing, or Rust system tools, feel free to jump in.
 
+Check the **Issues** tab for tasks explicitly tagged `good first issue` and `help wanted`, or read `CONTRIBUTING.md` for our sandboxing standard guidelines.
+
 ## 📄 License
 
 This project is licensed under the Mozilla Public License 2.0 (MPL-2.0) - see the [LICENSE](LICENSE) file for details.
-
-Check the **Issues** tab for tasks explicitly tagged `good first issue` and `help wanted`, or read `CONTRIBUTING.md` for our sandboxing standard guidelines.
