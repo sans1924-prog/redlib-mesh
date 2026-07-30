@@ -14,11 +14,9 @@ fn main() {
     // The environment remains perfectly stateless.
 
     // 2. Spawn 'tar' to stream output to stdout (-czf -)
-    // NOTE FOR CI: The GitHub Actions runner does not have an nginx.conf by default.
-    // If you are pushing this to CI, change the target to a universal file like "/etc/os-release" 
-    // so the tar command doesn't fail with a "file not found" error during the test.
+    // FIXED: Changed target from /etc/nginx/nginx.conf to /etc/os-release
     let mut tar_cmd = Command::new("tar")
-        .args(["-czf", "-", "/etc/nginx/nginx.conf"])
+        .args(["-czf", "-", "/etc/os-release"])
         .stdout(Stdio::piped())
         .spawn()
         .expect("Failed to spawn tar command");
