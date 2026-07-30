@@ -73,7 +73,8 @@ jobs:
       run: |
         echo "Scanning runner disk for leaked cleartext state..."
         
-        if grep -rnw "${{ github.workspace }}" -e "SUPER_SECRET_MEMORY_PAYLOAD_1337"; then
+        # Exclude the .github and .git folders to prevent false positives from this ci.yml file
+        if grep -rnw --exclude-dir=".github" --exclude-dir=".git" "${{ github.workspace }}" -e "SUPER_SECRET_MEMORY_PAYLOAD_1337"; then
           echo "❌ FATAL: Cleartext payload leaked to physical disk!"
           exit 1
         else
