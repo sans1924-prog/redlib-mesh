@@ -1,6 +1,13 @@
 {
   "private_key_path": "/home/user/.ssh/id_ed25519",
   "nodes": [
-    {"name": "edge-us-east", "host": "198.51.100.1", "port": 22, "user": "admin"}
+    {
+      "name": "edge-us-east",
+      "host": "198.51.100.1",
+      "port": 22,
+      "user": "admin",
+      "host_key_algo": "ssh-ed25519",
+      "host_key_b64": "AAAAC3NzaC1lZDI1NTE5AAAAIOMqqnkVzrm0SdG6UOoqKLsabgH5C9okWi0dh2l9GKJl" 
+    }
   ]
 }
