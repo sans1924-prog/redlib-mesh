@@ -1,0 +1,13 @@
+[package]
+name = "redlib-mesh-backup"
+version = "0.1.0"
+edition = "2021"
+license = "MPL-2.0"
+publish = false
+
+[[bin]]
+name = "redlib-mesh-backup"
+path = "main.rs"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
